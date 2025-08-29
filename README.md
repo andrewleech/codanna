@@ -122,8 +122,13 @@ Drop codanna in as an MCP server, point Claude at it, and watch it stop hand-wav
 
 ### MCP Plug-In
 
+Register in current claude project:
+```bash
+claude mcp add codanna -- codanna serve --watch
+```
+
+or add this to your .mcp.json:
 ```json
-# Add this to your .mcp.json:
 {
   "mcpServers": {
     "codanna": {
